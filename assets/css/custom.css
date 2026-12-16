@@ -24,8 +24,11 @@ header nav, header a {
 
 /* Logo at the top of the homepage (figure with class="logo" in content/_index.md) */
 img.logo {
-    max-width: 328px;   /* the logo's native width, so it never blurs */
+    /* spans the content width; the source is only 328 px wide, so it looks
+       soft when enlarged. Replace assets/oscv-logo-white-bg.png with a larger
+       PNG or an SVG of the same name to make it sharp */
     width: 100%;
+    max-width: none;
     margin: 0 auto;
     display: block;
 }
