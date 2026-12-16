@@ -15,33 +15,19 @@ pageRef = "news"
 identifier = "j4KkWsVtcj"
 weight = 9_999
 
-[[main]]
-name = "Members"
-pre = "heart"
-pageRef = "pages/members"
-identifier = "97OmlmaE8P"
-weight = 9_999
-
 [[footer]]
 none = "none"
 
 [[footer]]
 name = "Email Us"
 pre = "email"
-url = "mailto:osct@unito.it"
+url = "mailto:opensciencevictoria@gmail.com"
 identifier = "K9FEoh4Igs"
 weight = 1
 
 [[footer]]
-name = "Instagram"
-pre = "instagram"
-url = "https://www.instagram.com/osctorino/"
-identifier = "0Gr5BdORyo"
-weight = 9_999
-
-[[footer]]
-name = "Linkedin"
+name = "LinkedIn"
 pre = "linkedin"
-url = "https://www.linkedin.com/company/open-science-community-torino/"
+url = "https://www.linkedin.com/groups/36970057/"
 identifier = "f2b461fa83"
 weight = 2

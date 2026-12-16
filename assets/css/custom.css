@@ -32,9 +32,3 @@ article img.logo {
     display: block;
 }
 
-/* Dark mode: the navy parts of the transparent logo vanish on a dark
-   background, so give the logo a thin white halo there */
-html.dark article img.logo,
-html.dark header img {
-    filter: drop-shadow(0 0 1px #ffffff) drop-shadow(0 0 2px #ffffff);
-}
