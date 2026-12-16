@@ -12,12 +12,13 @@
     }
 </style>
 
-# Benvenuti!
+# Welcome to the Open Science Community of Victoria (OSCV)
 
-L'Open Science Community Torino è un'organizzazione dal basso composta da ricercatori, tecnici, data steward e cittadini che insegna, promuove e diffonde le pratiche di Scienza Aperta nel mondo accademico e oltre. Contiamo membri provenienti da tutte e quattro le principali organizzazioni di ricerca di Torino e dintorni: l'Università di Torino, il Politecnico di Torino, l'Istituto Nazionale di Ricerca Metrologica e l'Università del Piemonte Orientale, ma anche cittadini non affiliati e persone che lavorano in aziende private. Non siamo ufficialmente sponsorizzati da alcuna istituzione.
+The Open Science Community of Victoria (OSCV) is a collaborative initiative between the University of Victoria (UVic) and Royal Roads University (RRU). This cross-institutional, multidisciplinary community exists to promote transparency and openness in research. View our Community Statement, Guiding Principles, and Code of Conduct to learn more.
 
-Ci interessiamo all'implementazione della Scienza Aperta in tutti i suoi contesti e forme: dalla ricerca riproducibile alla gestione FAIR dei dati, dalla ricerca etica e trasparente alla citizen science, dall'Open Access alla riforma della comunicazione e della valutazione scientifica.
-Se vuoi entrare in contatto con altri ricercatori per discutere di Scienza Aperta e della sua implementazione, l'Open Science Community è il posto giusto per te!
+The community organizes events such as lectures, workshops, panels, and show-and-tell sessions that address current topics in Open Science. These events serve as focal points for interaction between members and the academic community, providing opportunities for outreach and advocacy.
+
+OSCV is proud to be part of the International Network of Open Science & Scholarship Communities (INOSC) which is a collaborative network of communities that connects and supports local and regional Open Science and Open Scholarship initiatives around the world. To learn more about INOSC, watch the introductory video or read their whitepaper.
 
 ## A chi è rivolta l'OSCT?
 
