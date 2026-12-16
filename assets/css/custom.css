@@ -18,7 +18,7 @@ html {
 }
 
 h1, h2, h3, h4, h5, h6,
-header nav, header a {
+.main-menu nav, .main-menu a {
     font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
 }
 
@@ -32,3 +32,22 @@ article img.logo {
     display: block;
 }
 
+
+/* Header and nav bar spacing.
+   The logo already contains the community name, so the text title is hidden (disableTextInHeader = true in params.toml)
+   and the logo is shown at a readable height instead of the theme's 80 px maximum width. */
+.main-menu img.logo {
+    height: 2.75rem;
+    width: auto;
+    max-width: none;
+    max-height: none;
+}
+@media (min-width: 768px) {
+    .main-menu img.logo { height: 3.5rem; }
+}
+/* Even spacing between menu items, a little more room between each icon and its label,
+   and the menu text vertically centred against the logo */
+.main-menu nav { column-gap: 1.75rem; }
+.main-menu nav a > span.mr-1 { margin-right: 0.4rem; }
+.main-menu nav a { line-height: 1; }
+.main-menu { padding-top: 0.5rem; padding-bottom: 0.5rem; }

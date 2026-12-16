@@ -1,22 +1,16 @@
 [[main]]
-none = "none"
-
-[[main]]
 name = "Join Us"
 pre = "star"
 pageRef = "pages/join_us"
 identifier = "Oux6KC42kf"
-weight = 9_999
+weight = 10
 
 [[main]]
 name = "News"
 pre = "fire"
 pageRef = "news"
 identifier = "j4KkWsVtcj"
-weight = 9_999
-
-[[footer]]
-none = "none"
+weight = 20
 
 [[footer]]
 name = "Email Us"
