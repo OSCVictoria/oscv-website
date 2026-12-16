@@ -21,7 +21,7 @@ buymeacoffee = { }
 verification = { }
 rssnext = { }
 advertisement = { }
-defaultBackgroundImage = "OSCT_Background_darker.webp"
+defaultSocialImage = "oscv-social.png"
 enableStyledScrollbar = true
 mainSections = [ "news" ]
 
@@ -36,7 +36,7 @@ showAppearanceSwitcher = true
 showScrollToTop = true
 
 [homepage]
-layout = "background"
+layout = "page"
 showRecent = true
 showRecentItems = 5
 showMoreLink = true
@@ -45,7 +45,6 @@ cardView = false
 cardViewScreenWidth = false
 layoutBackgroundBlur = false
 disableHeroImageFilter = true
-homepageImage = "OSCT_back.webp"
 
 [article]
 showDate = true
