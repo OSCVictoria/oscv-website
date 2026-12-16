@@ -1,6 +1,6 @@
 <par>
 {{< figure
-    src="oscv-logo-white-bg.png"
+    src="oscv-logo.png"
     alt="The logo of the Open Science Community Victoria"
     class="logo"
     >}}

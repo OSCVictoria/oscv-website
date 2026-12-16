@@ -25,10 +25,17 @@ header nav, header a {
 /* Logo at the top of the homepage (figure with class="logo" in content/_index.md) */
 img.logo {
     /* spans the content width; the source is only 328 px wide, so it looks
-       soft when enlarged. Replace assets/oscv-logo-white-bg.png with a larger
+       soft when enlarged. Replace assets/oscv-logo.png with a larger
        PNG or an SVG of the same name to make it sharp */
     width: 100%;
     max-width: none;
     margin: 0 auto;
     display: block;
+}
+
+/* Dark mode: the navy parts of the transparent logo vanish on a dark
+   background, so give the logo a thin white halo there */
+html.dark img.logo,
+html.dark header img {
+    filter: drop-shadow(0 0 1px #ffffff) drop-shadow(0 0 2px #ffffff);
 }
