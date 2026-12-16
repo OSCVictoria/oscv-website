@@ -1,7 +1,7 @@
 [[main]]
 name = "Join Us"
 pre = "star"
-pageRef = "pages/join_us"
+url = "https://lib.uvic.ca/oscvsignup"
 identifier = "Oux6KC42kf"
 weight = 10
 
