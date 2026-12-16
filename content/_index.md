@@ -36,6 +36,12 @@ OSCV aims to drive cultural and institutional change by bringing together and su
 
 The community is intended to be inclusive and welcoming to individuals of all expertise levels and backgrounds, including university faculty, graduate students, undergraduate students, postdocs, and support staff from UVic and RRU as well as interested community members.
 
+# How to join OSCV?
+
+Complete the Join the Open Scholarship Community Victoria Google Form by clicking the button below, and one of our Core Team members will follow-up with you in 1-5 days.
+
+Join the [OSC Victoria Google Group](https://groups.google.com/g/oscvictoria). This private discussion forum is intended for members of the OSCV community as a means of sharing ideas, resources, and best practices pertaining to open research practices.
+
 <div class="cta">
 
 {{< button href="https://lib.uvic.ca/oscvsignup" target="_blank" >}}
