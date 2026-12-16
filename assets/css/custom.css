@@ -65,3 +65,14 @@ h1.text-4xl {
 }
 .prose h2 { font-size: 1.5rem; line-height: 1.3; }
 .prose h3 { font-size: 1.25rem; line-height: 1.4; }
+
+/* Justified body paragraphs on tablets and desktops. hyphens: auto (which uses
+   the page's lang="en") splits long words so the gaps between words stay small.
+   Phones keep left-aligned text, because narrow justified lines leave large gaps. */
+@media (min-width: 640px) {
+    .prose p {
+        text-align: justify;
+        hyphens: auto;
+        -webkit-hyphens: auto;
+    }
+}
