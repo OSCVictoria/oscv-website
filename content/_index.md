@@ -36,8 +36,12 @@ OSCV aims to drive cultural and institutional change by bringing together and su
 
 The community is intended to be inclusive and welcoming to individuals of all expertise levels and backgrounds, including university faculty, graduate students, undergraduate students, postdocs, and support staff from UVic and RRU as well as interested community members.
 
+<div class="cta">
+
 {{< button href="https://lib.uvic.ca/oscvsignup" target="_blank" >}}
 Join OSCV
 {{< /button >}}
+
+</div>
 
 ---
