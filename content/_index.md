@@ -1,7 +1,7 @@
 <par>
 {{< figure
-    src="Logo_OSC_Torino.png"
-    alt="The logo of the Open Science Community Torino"
+    src="oscv-logo-white-bg.png"
+    alt="The logo of the Open Science Community Victoria"
     class="logo"
     >}}
 

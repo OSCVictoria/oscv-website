@@ -21,3 +21,11 @@ h1, h2, h3, h4, h5, h6,
 header nav, header a {
     font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
 }
+
+/* Logo at the top of the homepage (figure with class="logo" in content/_index.md) */
+img.logo {
+    max-width: 328px;   /* the logo's native width, so it never blurs */
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+}
