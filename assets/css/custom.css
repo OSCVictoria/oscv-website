@@ -1,8 +1,23 @@
+/* Body text: Atkinson Hyperlegible Next, chosen for readability */
 @font-face {
     font-family: AtkinsonHyperlegibleNext;
-    src: url('/fonts/AtkinsonHyperlegibleNext.ttf')
+    src: url('../fonts/AtkinsonHyperlegibleNext.ttf');
+    font-display: swap;
+}
+
+/* Headings: Montserrat, a geometric sans close to the OSCV wordmark (SIL Open Font License) */
+@font-face {
+    font-family: Montserrat;
+    src: url('../fonts/Montserrat-Variable.ttf') format('truetype');
+    font-weight: 100 900;
+    font-display: swap;
 }
 
 html {
-    font-family: AtkinsonHyperlegibleNext;
+    font-family: AtkinsonHyperlegibleNext, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+header nav, header a {
+    font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
 }
