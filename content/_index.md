@@ -14,28 +14,13 @@
 
 # Welcome to the Open Science Community of Victoria (OSCV)
 
-The Open Science Community of Victoria (OSCV) is a collaborative initiative between the University of Victoria (UVic) and Royal Roads University (RRU). This cross-institutional, multidisciplinary community exists to promote transparency and openness in research. View our Community Statement, Guiding Principles, and Code of Conduct to learn more.
+The Open Science Community of Victoria (OSCV) is a collaborative initiative between the University of Victoria (UVic) and Royal Roads University (RRU). This cross-institutional, multidisciplinary community exists to promote transparency and openness in research. View our [Community Statement, Guiding Principles, and Code of Conduct](/pages/code_of_conduct/) to learn more.
 
 The community organizes events such as lectures, workshops, panels, and show-and-tell sessions that address current topics in Open Science. These events serve as focal points for interaction between members and the academic community, providing opportunities for outreach and advocacy.
 
 OSCV is proud to be part of the International Network of Open Science & Scholarship Communities (INOSC) which is a collaborative network of communities that connects and supports local and regional Open Science and Open Scholarship initiatives around the world. To learn more about INOSC, watch the introductory video or read their whitepaper.
 
-## A chi è rivolta l'OSCT?
-
-Se sei un ricercatore o sei interessato alla ricerca, e stai cercando di essere più collaborativo, trasparente, efficiente e di avere una maggiore diffusione del tuo lavoro, l'Open Science Community fa al caso tuo! Non è necessario vivere a Torino per connetterti: se sei entusiasta della Scienza Aperta quanto noi, unisciti!
-
-Per creare uno spazio sicuro e accogliente, chiediamo a tutti i nostri membri di seguire le [Linee guida della Community](pages/code_of_conduct).
-
-## Cosa fa l'OSCT?
-
-L'Open Science Community Torino mira a favorire l'adozione di pratiche scientifiche aperte, riproducibili e trasparenti tra i ricercatori che lavorano in Piemonte. Per farlo, si concentra su quattro pilastri: Organizzare il movimento della Scienza Aperta, Supportare i ricercatori interessati alla Scienza Aperta, Connetterli tra loro per condividere metodi e buone pratiche e Formare (Train) i nuovi arrivati sui metodi e la filosofia della Scienza Aperta.
-
-Puoi leggere di più su queste idee nella [Dichiarazione di Missione](pages/mission) dell'OSCT.
-Se sei interessato a come funziona l'OSCT, consulta l'Handbook su [handbook.osc.to](https://handbook.osc.to/) per saperne di più!
-
-## Unisciti all'Open Science Community Torino
-
-Se hai domande o dubbi, scrivi a osct@unito.it per metterti in contatto con noi. Se sei interessato a unirti come membro dell'Open Science Community Torino, visita la [pagina "Unisciti a noi"](pages/join_us).
+{{< vimeo id="510808878" >}}
 
 ## Incontra i Coordinatori della Community
 
