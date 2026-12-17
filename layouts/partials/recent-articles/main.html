@@ -1,0 +1,43 @@
+{{- /*
+  OSCV override of Blowfish's homepage "Recent" section: news cards in the
+  same style as the Members page. Number of posts: showRecentItems in
+  params.toml ([homepage]). Card image: the post's feature.jpg/png, or a
+  gradient panel with the OSCV feather if the post has none.
+*/ -}}
+{{- if site.Params.homepage.showRecent | default false }}
+{{- $n := site.Params.homepage.showRecentItems | default 3 }}
+{{- $posts := first $n (where site.RegularPages "Type" "in" site.Params.mainSections).ByDate.Reverse }}
+<section class="news-section" aria-labelledby="latest-news">
+  <h2 id="latest-news" class="news-heading">Latest news</h2>
+  <div class="news-grid">
+  {{- range $posts }}
+    <a class="news-card" href="{{ .RelPermalink }}">
+      {{- $img := .Resources.GetMatch "feature*" }}
+      <div class="news-thumb{{ if and $img (eq .Params.thumbFit "contain") }} news-thumb-white{{ end }}">
+      {{- if and $img (eq .Params.thumbFit "contain") }}
+        {{- /* thumbFit: contain in a post's front matter shows the whole image (for logos) */ -}}
+        {{- $t := $img.Resize "560x webp q80" }}
+        <img class="news-thumb-logo" src="{{ $t.RelPermalink }}" alt="" loading="lazy">
+      {{- else if $img }}
+        {{- $t := $img.Fill "640x360 Center q80 webp" }}
+        <img src="{{ $t.RelPermalink }}" width="640" height="360" alt="" loading="lazy">
+      {{- else }}
+        {{- with resources.Get "oscv-logo.png" }}{{ $l := .Resize "400x" }}<img class="news-thumb-logo" src="{{ $l.RelPermalink }}" alt="" loading="lazy">{{ end }}
+      {{- end }}
+      </div>
+      <div class="news-body">
+        <time class="news-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+        <h3 class="news-title">{{ .Title }}</h3>
+        {{- with .Summary }}<p class="news-summary">{{ . | plainify | truncate 140 }}</p>{{ end }}
+        <span class="news-more">Read more <span aria-hidden="true">&rarr;</span></span>
+      </div>
+    </a>
+  {{- end }}
+  </div>
+  {{- if site.Params.homepage.showMoreLink | default false }}
+  <div class="news-all">
+    <a class="news-all-link" href="{{ site.Params.homepage.showMoreLinkDest | default "/news/" | relLangURL }}">All news</a>
+  </div>
+  {{- end }}
+</section>
+{{- end }}

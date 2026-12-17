@@ -3,6 +3,7 @@ title: "The Future is Open: Launching the Open Science Community of Victoria (OS
 date: 2025-06-18
 summary: "OSCV is a new, collaborative initiative from the University of Victoria and Royal Roads University, dedicated to promoting open research practices."
 showHero: true
+thumbFit: contain
 ---
 
 *As published on June 18, 2025 on the [Scholarly Communications @ UVic blog](https://onlineacademiccommunity.uvic.ca/scholarlycommunications/2025/06/18/the-future-is-open-launching-the-open-science-community-of-victoria-oscv/)*
