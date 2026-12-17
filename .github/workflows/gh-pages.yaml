@@ -9,6 +9,11 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Rebuilds the site every night at 3:00 AM Pacific (11:00 UTC) so the member
+  # count on the Members page, read from Google Sheets at build time, stays current
+  schedule:
+    - cron: "0 11 * * *"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read

@@ -1,0 +1,53 @@
+{{- /*
+  Shows the number of OSCV members.
+  The number comes from a Google Sheet cell published as CSV; the link is
+  memberCountCSV in config/_default/params.toml. It is fetched each time the
+  site is built (on every push, and nightly by the GitHub Actions workflow).
+  If the link is empty or the fetch fails, memberCountFallback is used, and if
+  that is 0 too, nothing is shown.
+*/ -}}
+{{- $count := 0 -}}
+{{- with site.Params.memberCountCSV -}}
+  {{- with try (resources.GetRemote .) -}}
+    {{- with .Err -}}
+      {{- warnf "member-count: could not fetch the member count: %s" . -}}
+    {{- else with .Value -}}
+      {{- /* use the first line that has digits; commas such as 1,234 are dropped */ -}}
+      {{- $digits := "" -}}
+      {{- range split (.Content | strings.TrimSpace) "\n" -}}
+        {{- if not $digits }}{{ $digits = replaceRE `[^0-9]` "" . }}{{ end -}}
+      {{- end -}}
+      {{- with $digits -}}{{- $count = int . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq $count 0 -}}{{- $count = site.Params.memberCountFallback | default 0 | int -}}{{- end -}}
+{{- if gt $count 0 -}}
+<section class="member-count not-prose" aria-label="Number of members">
+  <span class="member-count-number" data-count="{{ $count }}">{{ lang.FormatNumber 0 $count }}</span>
+  <span class="member-count-label">{{ .Get "label" | default "members and counting" }}</span>
+  <a class="member-count-join" href="https://lib.uvic.ca/oscvsignup" target="_blank" rel="noopener">Become a member</a>
+</section>
+<script>
+  /* Counts up from 0 when the number scrolls into view; skipped for people who prefer reduced motion */
+  (function () {
+    var el = document.querySelector('.member-count-number');
+    if (!el || !('IntersectionObserver' in window) ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var target = parseInt(el.dataset.count, 10), fmt = new Intl.NumberFormat('en');
+    var obs = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      obs.disconnect();
+      var start = null, ms = 1400;
+      function step(t) {
+        if (!start) start = t;
+        var p = Math.min((t - start) / ms, 1), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt.format(Math.round(target * eased));
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+    obs.observe(el);
+  })();
+</script>
+{{- end -}}

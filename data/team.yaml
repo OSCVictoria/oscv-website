@@ -1,0 +1,32 @@
+# OSCV core team, shown on the Members page in this order.
+#
+# For each person:
+#   name:  full name
+#   role:  short role or affiliation (optional)
+#   photo: file name of a photo in assets/team/ (optional; leave it out to
+#          show the person's initials instead). Any size works; it is
+#          cropped to a square from the centre.
+#   bio:   two or three sentences. Markdown links work, e.g. [ORCID](https://orcid.org/...)
+#
+# "Second Person" and "Third Person" are PLACEHOLDERS. Replace or delete them.
+
+people:
+  - name: "Monique Grenier"
+    role: "Co-founder; Science and Research Data Literacy Librarian, University of Victoria."
+    photo: "monique-grenier.jpg"
+    bio: "Monique Grenier is the Science and Research Data Literacy Librarian at UVic Libraries and a co-founder of the Open Science Community of Victoria. Monique works to make research more reproducible and accessible, helping researchers share their data and methods openly, and champions initiatives such as the Reproducibility for All series and OSCV's practical data skills workshops."
+
+  - name: "James M. Clay"
+    role: "Co-founder; Postdoctoral Fellow, University of Victoria."
+    photo: "james-clay.jpg"
+    bio: "James M. Clay is a health researcher and a co-founder of the Open Science Community of Victoria. In 2019, James founded the University of Portsmouth branch of ReproducibiliTea, an open science journal club that went on to thrive. James is interested in research methods and has published on multiple imputation, statistical bias, and alcohol industry influence on science, including recent work on minimum alcohol pricing and industry-funded research forums."
+
+  - name: "Dr. Elisabeth Childs"
+    role: "Professor, Royal Roads University"
+    photo: "elisabeth-childs.jpg"
+    bio: "Placeholder bio. Replace this text in data/team.yaml."
+
+  - name: "Anthony Truelove"
+    role: "Core team; PhD Student, University of Victoria."
+    photo: "anthony-truelove.jpg"
+    bio: "Placeholder bio. Replace this text in data/team.yaml."
