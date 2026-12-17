@@ -1,0 +1,27 @@
+# OSCV core team, shown on the Members page in this order.
+#
+# For each person:
+#   name:  full name
+#   role:  short role or affiliation (optional)
+#   photo: file name of a photo in assets/team/ (optional; leave it out to
+#          show the person's initials instead). Any size works; it is
+#          cropped to a square from the centre.
+#   bio:   two or three sentences. Markdown links work, e.g. [ORCID](https://orcid.org/...)
+#
+# The three entries below are PLACEHOLDERS. Replace them with the real team.
+
+people:
+  - name: "Firstname Lastname"
+    role: "Co-lead, University of Victoria Libraries"
+    photo: ""
+    bio: "Placeholder bio. Two or three sentences about who this person is, what they work on, and why they care about open science."
+
+  - name: "Second Person"
+    role: "Core team, Royal Roads University"
+    photo: ""
+    bio: "Placeholder bio. Replace this text in data/team.yaml."
+
+  - name: "Third Person"
+    role: "Core team"
+    photo: ""
+    bio: "Placeholder bio. Replace this text in data/team.yaml."

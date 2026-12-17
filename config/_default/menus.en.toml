@@ -6,6 +6,13 @@ identifier = "Oux6KC42kf"
 weight = 10
 
 [[main]]
+name = "Members"
+pre = "users"
+pageRef = "pages/members"
+identifier = "members"
+weight = 15
+
+[[main]]
 name = "News"
 pre = "fire"
 pageRef = "news"

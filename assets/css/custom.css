@@ -79,3 +79,63 @@ h1.text-4xl {
     padding: 1rem 2.75rem;
     border-radius: 0.6rem;
 }
+
+/* Members page: member count (layouts/shortcodes/member-count.html) */
+.member-count {
+    text-align: center;
+    margin: 1.5rem 0 2rem;
+}
+.member-count-number {
+    display: block;
+    font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: rgb(var(--color-primary-600));
+}
+.member-count-label {
+    font-size: 1.125rem;
+    color: rgb(var(--color-neutral-600));
+}
+
+/* Members page: core team cards (layouts/shortcodes/team.html, people in data/team.yaml) */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 2rem;
+    margin: 1.5rem 0 2rem;
+}
+.team-card { text-align: center; }
+.team-photo {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 0.75rem;
+}
+.team-initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(var(--color-primary-100));
+    color: rgb(var(--color-primary-700));
+    font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.team-name {
+    font-family: Montserrat, AtkinsonHyperlegibleNext, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
+}
+.team-role {
+    color: rgb(var(--color-secondary-600));
+    font-weight: 600;
+    margin: 0.25rem 0 0.5rem;
+}
+.team-bio {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}

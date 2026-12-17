@@ -56,3 +56,9 @@ toLower = false
   name = "fragmentrefs"
   type = "fragments"
   weight = 10
+
+# Re-download remote files (the member count from Google Sheets) at most once an hour
+# when building locally; CI always starts with an empty cache
+[caches.getresource]
+dir = ":cacheDir/:project"
+maxAge = "1h"

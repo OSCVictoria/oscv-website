@@ -25,6 +25,15 @@ defaultSocialImage = "oscv-social.png"
 enableStyledScrollbar = true
 mainSections = [ "news" ]
 
+
+# Member count on the Members page (layouts/shortcodes/member-count.html).
+# memberCountCSV: link to ONE Google Sheet cell published as CSV
+#   (File > Share > Publish to web > choose the cell > Comma-separated values).
+#   Everything you publish is public, so publish only the count cell.
+# memberCountFallback: shown if the link is empty or cannot be reached; 0 hides the count.
+memberCountCSV = ""
+memberCountFallback = 0
+
 [header]
 layout = "fixed-fill-blur"
 
