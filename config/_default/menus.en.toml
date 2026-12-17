@@ -25,3 +25,10 @@ pre = "linkedin"
 url = "https://www.linkedin.com/groups/36970057/"
 identifier = "f2b461fa83"
 weight = 2
+
+[[footer]]
+name = "Join Us"
+pre = "star"
+url = "https://lib.uvic.ca/oscvsignup"
+identifier = "footer-join-us"
+weight = 3
