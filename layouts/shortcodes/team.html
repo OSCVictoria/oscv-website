@@ -5,20 +5,26 @@
 */ -}}
 <div class="team-grid not-prose">
 {{- range hugo.Data.team.people }}
-  <div class="team-card">
-    {{- $img := "" -}}
-    {{- with .photo }}{{ $img = resources.Get (printf "team/%s" .) }}{{ end -}}
-    {{- if $img }}
-      {{- $sq := $img.Fill "400x400 Center q85 webp" }}
-      <img class="team-photo" src="{{ $sq.RelPermalink }}" width="200" height="200" alt="Photo of {{ .name }}" loading="lazy">
-    {{- else }}
-      {{- $initials := slice -}}
-      {{- range first 2 (split .name " ") }}{{ $initials = $initials | append (substr . 0 1) }}{{ end }}
-      <div class="team-photo team-initials" aria-hidden="true">{{ delimit $initials "" }}</div>
-    {{- end }}
-    <h3 class="team-name">{{ .name }}</h3>
-    {{- with .role }}<p class="team-role">{{ . }}</p>{{ end }}
+  <article class="team-card">
+    <div class="team-head">
+      <div class="team-ring">
+      {{- $img := "" -}}
+      {{- with .photo }}{{ $img = resources.Get (printf "team/%s" .) }}{{ end -}}
+      {{- if $img }}
+        {{- $sq := $img.Fill "300x300 Center q85 webp" }}
+        <img class="team-photo" src="{{ $sq.RelPermalink }}" width="150" height="150" alt="Photo of {{ .name }}" loading="lazy">
+      {{- else }}
+        {{- $initials := slice -}}
+        {{- range first 2 (split .name " ") }}{{ $initials = $initials | append (substr . 0 1) }}{{ end }}
+        <div class="team-photo team-initials" aria-hidden="true">{{ delimit $initials "" }}</div>
+      {{- end }}
+      </div>
+      <div>
+        <h3 class="team-name">{{ .name }}</h3>
+        {{- with .role }}<p class="team-role">{{ . }}</p>{{ end }}
+      </div>
+    </div>
     {{- with .bio }}<div class="team-bio">{{ . | markdownify }}</div>{{ end }}
-  </div>
+  </article>
 {{- end }}
 </div>
