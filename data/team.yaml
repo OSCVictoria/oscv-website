@@ -21,7 +21,7 @@ people:
     photo: "james-clay.jpg"
     bio: "James M. Clay is a health researcher and a co-founder of the Open Science Community of Victoria. In 2019, James founded the University of Portsmouth branch of ReproducibiliTea, an open science journal club that went on to thrive. James is interested in research methods and has published on multiple imputation, statistical bias, and alcohol industry influence on science."
 
-  - name: "Dr. Elisabeth Childs"
+  - name: "Dr Elisabeth Childs"
     role: "Core team; Professor, Royal Roads University"
     photo: "elisabeth-childs.jpg"
     bio: "Placeholder bio. Replace this text in data/team.yaml."
