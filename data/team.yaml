@@ -11,15 +11,15 @@
 # The three entries below are PLACEHOLDERS. Replace them with the real team.
 
 people:
-  - name: "Firstname Lastname"
-    role: "Co-lead, University of Victoria Libraries"
+  - name: "Monique Grenier"
+    role: "Science and Research Data Literacy Librarian, University of Victoria"
     photo: ""
-    bio: "Placeholder bio. Two or three sentences about who this person is, what they work on, and why they care about open science."
+    bio: "Monique is the Science and Research Data Literacy Librarian at UVic Libraries and a co-founder of the Open Science Community of Victoria. She works to make research more reproducible and accessible, helping researchers share their data and methods openly. She also champions initiatives such as the Reproducibility for All series and OSCV's practical data skills workshops."
 
-  - name: "Second Person"
-    role: "Core team, Royal Roads University"
+  - name: "Dr. James M. Clay"
+    role: "Postdoctoral Fellow, University of Victoria | Dalhousie University"
     photo: ""
-    bio: "Placeholder bio. Replace this text in data/team.yaml."
+    bio: "James is s a health researcher and a co-founder of the Open Science Community of Victoria. In 2019, James founded the University of Portsmouth branch of ReproducibiliTea, an open science journal club that went on to thrive. James is interested in research methods and has published on multiple imputation, statistical bias and alcohol industry influence on science."
 
   - name: "Third Person"
     role: "Core team"
