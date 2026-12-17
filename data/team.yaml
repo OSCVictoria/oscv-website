@@ -13,7 +13,7 @@
 people:
   - name: "Monique Grenier"
     role: "Co-founder; Science and Research Data Literacy Librarian, University of Victoria."
-    photo: ""
+    photo: "monique-grenier.jpg"
     bio: "Monique Grenier is the Science and Research Data Literacy Librarian at UVic Libraries and a co-founder of the Open Science Community of Victoria. Monique works to make research more reproducible and accessible, helping researchers share their data and methods openly, and champions initiatives such as the Reproducibility for All series and OSCV's practical data skills workshops."
 
   - name: "James M. Clay"
@@ -23,10 +23,10 @@ people:
 
   - name: "Dr. Elisabeth Childs"
     role: "Professor, Royal Roads University"
-    photo: ""
+    photo: "elisabeth-childs.jpg"
     bio: "Placeholder bio. Replace this text in data/team.yaml."
 
   - name: "Anthony Truelove"
     role: "Core team; PhD Student, University of Victoria."
-    photo: ""
+    photo: "anthony-truelove.jpg"
     bio: "Placeholder bio. Replace this text in data/team.yaml."
