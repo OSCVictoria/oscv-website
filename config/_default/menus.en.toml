@@ -22,7 +22,7 @@ weight = 20
 [[footer]]
 name = "Email Us"
 pre = "email"
-url = "mailto:opensciencevictoria@gmail.com"
+url = "mailto:oscv@uvic.ca"
 identifier = "K9FEoh4Igs"
 weight = 1
 
