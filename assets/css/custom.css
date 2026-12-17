@@ -24,8 +24,8 @@ h1, h2, h3, h4, h5, h6,
 
 /* Logo at the top of the homepage (figure with class="logo" in content/_index.md) */
 article img.logo {
-    /* spans the content width; assets/oscv-logo.png is a 2000 px render of
-       the vector remake assets/oscv-logo.svg, so it stays sharp */
+    /* spans the content width; assets/oscv-logo.png is a 2000 px transparent copy
+       of the original high resolution logo (2620 px JPG), so it stays sharp */
     width: 100%;
     max-width: none;
     margin: 0 auto;
