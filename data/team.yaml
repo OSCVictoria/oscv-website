@@ -12,21 +12,21 @@
 
 people:
   - name: "Monique Grenier"
-    role: "Co-founder; Science and Research Data Literacy Librarian, UVic Libraries"
+    role: "Co-founder; Science and Research Data Literacy Librarian, University of Victoria."
     photo: ""
     bio: "Monique Grenier is the Science and Research Data Literacy Librarian at UVic Libraries and a co-founder of the Open Science Community of Victoria. Monique works to make research more reproducible and accessible, helping researchers share their data and methods openly, and champions initiatives such as the Reproducibility for All series and OSCV's practical data skills workshops."
 
   - name: "James M. Clay"
-    role: "Co-founder"
+    role: "Co-founder; Postdoctoral Fellow, University of Victoria."
     photo: "james-clay.jpg"
-    bio: "James M. Clay is a health researcher and a co-founder of the Open Science Community of Victoria. In 2019, James founded the University of Portsmouth branch of ReproducibiliTea, an open science journal club that went on to thrive. James is interested in research methods and has published on multiple imputation, statistical bias and alcohol industry influence on science, including recent work on minimum alcohol pricing and industry-funded research forums."
+    bio: "James M. Clay is a health researcher and a co-founder of the Open Science Community of Victoria. In 2019, James founded the University of Portsmouth branch of ReproducibiliTea, an open science journal club that went on to thrive. James is interested in research methods and has published on multiple imputation, statistical bias, and alcohol industry influence on science, including recent work on minimum alcohol pricing and industry-funded research forums."
 
-  - name: "Second Person"
-    role: "Core team, Royal Roads University"
+  - name: "Dr. Elisabeth Childs"
+    role: "Professor, Royal Roads University"
     photo: ""
     bio: "Placeholder bio. Replace this text in data/team.yaml."
 
-  - name: "Third Person"
-    role: "Core team"
+  - name: "Anthony Truelove"
+    role: "Core team; PhD Student, University of Victoria."
     photo: ""
     bio: "Placeholder bio. Replace this text in data/team.yaml."
