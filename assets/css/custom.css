@@ -372,3 +372,12 @@ article:has(.member-count) .article-content > h2::after {
     transition: background 0.15s ease, color 0.15s ease;
 }
 .news-all-link:hover { background: rgb(var(--color-primary-600)); color: #fff !important; }
+
+/* Site background: soft OSCV-coloured gradients with a faint network of
+   connected dots (static/images/oscv-background.webp, made for OSCV).
+   It sits on <html> so it fills the whole window; the page body is made
+   transparent so the background shows through. */
+html {
+    background: #f8fbfd url('../images/oscv-background.webp') center / cover no-repeat fixed;
+}
+body.bg-neutral { background-color: transparent; }
