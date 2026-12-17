@@ -23,8 +23,31 @@
 {{- end -}}
 {{- if eq $count 0 -}}{{- $count = site.Params.memberCountFallback | default 0 | int -}}{{- end -}}
 {{- if gt $count 0 -}}
-<div class="member-count not-prose">
-  <span class="member-count-number">{{ lang.FormatNumber 0 $count }}</span>
+<section class="member-count not-prose" aria-label="Number of members">
+  <span class="member-count-number" data-count="{{ $count }}">{{ lang.FormatNumber 0 $count }}</span>
   <span class="member-count-label">{{ .Get "label" | default "members and counting" }}</span>
-</div>
+  <a class="member-count-join" href="https://lib.uvic.ca/oscvsignup" target="_blank" rel="noopener">Become a member</a>
+</section>
+<script>
+  /* Counts up from 0 when the number scrolls into view; skipped for people who prefer reduced motion */
+  (function () {
+    var el = document.querySelector('.member-count-number');
+    if (!el || !('IntersectionObserver' in window) ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var target = parseInt(el.dataset.count, 10), fmt = new Intl.NumberFormat('en');
+    var obs = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      obs.disconnect();
+      var start = null, ms = 1400;
+      function step(t) {
+        if (!start) start = t;
+        var p = Math.min((t - start) / ms, 1), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt.format(Math.round(target * eased));
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+    obs.observe(el);
+  })();
+</script>
 {{- end -}}
