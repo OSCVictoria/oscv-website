@@ -30,3 +30,8 @@ people:
     role: "Core team; PhD Student, University of Victoria."
     photo: "anthony-truelove.jpg"
     bio: "Placeholder bio. Replace this text in data/team.yaml."
+
+  - name: "Caroline Winter"
+    role: "Core team; Scholarly Communications Specialist, University of Victoria."
+    photo: "caroline-winter.jpg"
+    bio: "Caroline Winter is the Scholarly Communications Specialist at the University of Victoria."
